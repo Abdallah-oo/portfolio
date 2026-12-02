@@ -11,7 +11,7 @@ class AppStrings {
   static const String githubUrl = 'https://github.com/Abdallah-oo';
   static const String linkedinUrl = 'https://www.linkedin.com/in/abdallah-oo/';
   static const String cvLink =
-      'https://drive.google.com/file/d/1GQ3m8Ggy7waH2DNUI9mOnP0M8tCgxsff/view?usp=sharing';
+      'https://drive.google.com/file/d/1RZGsWOuWahf0H79VNGiXKj5PeMiJe6T-/view?usp=sharing';
 
   static const String summary =
       'Flutter Developer with 1+ year of experience building '
@@ -56,7 +56,6 @@ class AppStrings {
         'Voice messages with background uploads and local caching',
         'Live presence and offline-first data synchronization',
       ],
-
     },
     {
       'number': '02',
@@ -86,7 +85,7 @@ class AppStrings {
       'image': 'assets/images/projects_covers/Sooq.webp',
       'youtubeUrl': 'https://youtu.be/mi5IiFXnmpM',
       'githubUrl': 'https://github.com/Abdallah-oo/sooq',
-'description':
+      'description':
           'Grocery shopping app built with Clean Architecture and Supabase, '
           'featuring a normalized PostgreSQL database, reusable pagination, '
           'offline-first caching, and advanced server-side search.',
@@ -233,13 +232,7 @@ class AppStrings {
     {
       'category': 'Tools',
       'icon': '🛠️',
-      'skills': [
-        'Git / GitHub',
-        'Postman',
-        'Figma',
-        'GitHub Actions',
-        'Fastlane',
-      ],
+      'skills': ['Git / GitHub', 'Postman', 'Figma', 'GitHub Actions', 'Fastlane'],
     },
   ];
 }
